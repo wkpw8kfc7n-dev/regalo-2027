@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6efe2">
+<meta name="robots" content="noindex">
+<title>Mi amor ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lora:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--crema:#f6efe2;--papel:#fdf9f0;--bordo:#6d1a2c;--bordo2:#4a0f1d;--verde:#23402f;--oro:#b8934a;--oro2:#e6cb8a;--tinta:#3a2a26;
+--serif:"Cormorant Garamond",Georgia,serif;--texto:"Lora",Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--crema);color:var(--tinta);font-family:var(--texto);font-weight:400;line-height:1.6;min-height:100vh;overflow-x:hidden}
+.screen{display:none;max-width:480px;margin:0 auto;padding:calc(24px + env(safe-area-inset-top)) 20px calc(48px + env(safe-area-inset-bottom));animation:entrar .6s ease both}
+.screen.on{display:block}
+@keyframes entrar{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+h1,h2,h3{font-family:var(--serif);font-weight:600;text-align:center;color:var(--bordo);line-height:1.2}
+h1{font-size:3rem;margin:8px 0 4px}
+h2{font-size:2rem;margin:48px 0 18px}
+h3{font-size:1.4rem;margin-bottom:6px}
+.adorno{text-align:center;color:var(--oro);letter-spacing:.5em;margin-bottom:22px}
+iframe{display:block;border:0;margin-bottom:28px}
+button{font-family:var(--serif);font-weight:600;cursor:pointer}
+.sobre-btn{display:block;width:100%;background:var(--papel);border:1px solid rgba(184,147,74,.5);border-radius:22px;padding:26px 16px 18px;margin-bottom:18px;box-shadow:0 10px 24px rgba(74,15,29,.10);color:var(--verde);font-size:1.5rem;transition:transform .2s}
+.sobre-btn:active{transform:scale(.98)}
+.sobre{position:relative;display:block;width:132px;height:86px;margin:0 auto 14px;perspective:500px;--c:var(--bordo)}
+.sobre i{position:absolute;display:block;left:0;top:0;width:100%;height:100%}
+.fondo{background:var(--bordo2);border-radius:6px}
+.hoja{background:var(--papel);left:10%!important;width:80%!important;top:10%!important;height:76%!important;border-radius:3px;transition:transform .5s .25s ease;z-index:1;color:var(--bordo);font-style:normal;font-size:1.2rem;text-align:center;line-height:2.4}
+.frente{background:var(--c);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:0 0 6px 6px;z-index:2;filter:brightness(1.12)}
+.solapa{background:var(--c);clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top;transition:transform .5s ease,z-index 0s .25s;z-index:3}
+.sello{width:20px!important;height:20px!important;left:56px!important;top:40px!important;border-radius:50%;background:radial-gradient(circle at 35% 35%,var(--oro2),var(--oro));z-index:4;transition:opacity .2s}
+.verde{--c:var(--verde)}
+.abriendo .solapa{transform:rotateX(180deg);z-index:0}
+.abriendo .hoja{transform:translateY(-34px)}
+.abriendo .sello{opacity:0}
+.volver{background:none;border:0;color:var(--verde);font-size:1.1rem;padding:6px 0;opacity:.8}
+.polaroid{background:#fffaf0;padding:12px 12px 10px;margin:22px auto 30px;max-width:320px;transform:rotate(-2.5deg);box-shadow:0 14px 30px rgba(40,10,15,.22);border-radius:3px}
+.polaroid img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#e9dfcc}
+.polaroid figcaption{font-family:var(--serif);font-style:italic;font-size:1.4rem;text-align:center;color:var(--bordo);padding-top:8px}
+.carta{background:var(--papel);color:var(--tinta);border-radius:16px;padding:28px 22px;box-shadow:0 10px 28px rgba(40,10,15,.12);border-top:3px solid var(--oro);font-size:1.04rem;line-height:1.8;font-weight:400}
+.carta p{margin-bottom:1.15em}
+.carta p:last-child{margin-bottom:0}
+.tarjeta{background:var(--papel);color:var(--tinta);border:1px solid rgba(184,147,74,.55);border-radius:18px;padding:22px 20px;text-align:center;margin-bottom:14px;box-shadow:0 8px 20px rgba(40,10,15,.08)}
+.tarjeta h3{color:var(--verde)}
+.icono{font-size:1.8rem;display:block;margin-bottom:4px}
+.gusta{text-align:center;margin-top:40px}
+.gusta button{background:var(--verde);color:var(--crema);border:1px solid var(--oro);border-radius:40px;padding:14px 26px;font-size:1.25rem}
+#frase{font-family:var(--serif);font-style:italic;font-size:1.9rem;color:var(--bordo);min-height:96px;display:flex;align-items:center;justify-content:center;transition:opacity .35s,transform .35s}
+#frase.off{opacity:0;transform:translateY(8px)}
+/* 2027 */
+body.noche{background:var(--bordo)}
+body.noche .volver{color:var(--oro2)}
+#s2 h2{color:var(--oro2)}
+.bloqueo{text-align:center;color:var(--crema);padding-top:14vh}
+.bloqueo svg{width:78px;height:78px;stroke:var(--oro2);fill:none;stroke-width:1.5}
+.bloqueo p{font-family:var(--serif);font-size:1.8rem;font-style:italic;margin:14px 0 30px}
+.cuenta{display:flex;justify-content:center;gap:12px}
+.cuenta div{width:92px;border:1px solid var(--oro);border-radius:16px;padding:12px 0;background:var(--bordo2)}
+.cuenta span{display:block;font-family:var(--serif);font-size:2.8rem;color:var(--oro2);font-variant-numeric:lining-nums tabular-nums;line-height:1.1}
+.cuenta small{font-size:.75rem;opacity:.8}
+.rasca{position:relative;height:190px;border-radius:18px;overflow:hidden;background:var(--papel);border:2px solid var(--oro);user-select:none;-webkit-user-select:none}
+.premio{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;font-family:var(--serif);font-size:1.8rem;color:var(--bordo);line-height:1.3}
+.rasca canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity .9s}
+.rasca canvas.fin{opacity:0;pointer-events:none}
+#fuegos{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:10}
+</style>
+</head>
+<body>
+
+<main class="screen on" id="home">
+  <h1>Mi amor ❤️</h1>
+  <div class="adorno">✦✦✦</div>
+  <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/4JvKYNMaSHle3YXp4Tsots?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  <button class="sobre-btn" id="b1" type="button">
+    <span class="sobre"><i class="fondo"></i><i class="hoja">♥</i><i class="frente"></i><i class="solapa"></i><i class="sello"></i></span>
+    El último de 2026
+  </button>
+  <button class="sobre-btn" id="b2" type="button">
+    <span class="sobre verde"><i class="fondo"></i><i class="hoja">♥</i><i class="frente"></i><i class="solapa"></i><i class="sello"></i></span>
+    <span id="t2">El primero de 2027 🔒</span>
+  </button>
+</main>
+
+<section class="screen" id="s1">
+  <button class="volver" type="button">← volver</button>
+  <figure class="polaroid">
+    <img src="https://i.postimg.cc/ydr9XG4t/IMG-1075.avif" alt="vos y yo, 2026">
+    <figcaption>vos y yo, 2026</figcaption>
+  </figure>
+  <article class="carta">
+<p>Mi amor:</p>
+<p>Y así, casi sin darnos cuenta, llegamos al último día del año. Otro año que se termina, un montón de recuerdos que quedan guardados y una cantidad enorme de momentos que, si pudiera volver a vivir, elegiría repetir con vos.</p>
+<p>No sé si alguna vez voy a encontrar las palabras exactas para explicarte lo importante que sos para mí. A veces siento que decirte «te amo» se queda corto para todo lo que realmente significa. Porque no se trata solamente de quererte, sino de elegirte, de disfrutar tu compañía, de extrañarte cuando no estás, de querer contarte hasta la cosa más insignificante que me pasó durante el día y de imaginarte en todos los planes que todavía nos quedan por vivir.</p>
+<p>Este año tuvimos nuestros momentos, nuestras risas, nuestras conversaciones, nuestros chistes y también esos días en los que las cosas no fueron tan fáciles. Pero si algo me llevo de este 2026 es que, con todo lo bueno y lo malo, volvería a elegir compartirlo con vos.</p>
+<p>Gracias por cada instante, por cada palabra, por cada demostración de amor y por todas esas pequeñas cosas que quizás para vos pasan desapercibidas, pero que para mí significan muchísimo. Gracias por ser parte de mi vida y por permitirme ser parte de la tuya.</p>
+<p>No quiero que esta sea solamente una carta de despedida del año. Quiero que también sea una promesa: la de seguir construyendo recuerdos juntos, seguir conociéndonos, aprendiendo el uno del otro, acompañándonos y encontrando motivos para reírnos incluso en los días más complicados.</p>
+<p>No sé exactamente qué nos espera en 2027. No puedo prometerte que todo va a ser perfecto, pero sí puedo decirte que tengo muchísimas ganas de vivirlo con vos. Quiero más salidas, más abrazos, más fotos, más conversaciones interminables, más aventuras, más risas y muchísimos momentos que todavía ni siquiera imaginamos.</p>
+<p>Si el 2026 me dejó algo claro, es que hay personas que hacen que el tiempo sea mucho más lindo simplemente por estar en él. Y vos sos esa persona para mí.</p>
+<p>Ojalá cuando mires hacia atrás y recuerdes este año, también encuentres en nuestros momentos juntos una razón para sonreír. Porque yo, sin ninguna duda, voy a hacerlo.</p>
+<p>Gracias por ser mi Sofi, por todo lo que sos y por todo lo que compartimos.</p>
+<p>Que termine el 2026, que empiece el 2027 y que nos encuentre juntos, eligiéndonos y queriéndonos cada día un poquito más.</p>
+<p>Te amo muchísimo, hoy, mañana y en todos los años que todavía nos quedan por vivir.</p>
+<p>Feliz año nuevo, mi amor.</p>
+<p>Con todo mi amor,<br>Ulises. ❤️</p>
+  </article>
+
+  <h2>Wrapped de nuestro 2026</h2>
+  <div class="tarjeta"><span class="icono">✨</span><h3>El mejor día</h3><p>La vez que nos quedamos a comer en la casa de Luca, después del parcial de química. Dormimos juntos, jugamos a la Play y cocinamos juntos, justo lo que necesito.</p></div>
+  <div class="tarjeta"><span class="icono">🍔</span><h3>Comida que más repetimos</h3><p>El gran basilisco en La Cabra Dorada y burgas (infaltables).</p></div>
+
+  <div class="gusta">
+    <button type="button" id="bg">Lo que más me gusta de vos</button>
+    <div id="frase" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="screen" id="s2">
+  <button class="volver" type="button">← volver</button>
+  <div class="bloqueo" id="bloqueo">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14.500v2.500"/></svg>
+    <p>se abre a las 00:00</p>
+    <div class="cuenta">
+      <div><span id="h">--</span><small>horas</small></div>
+      <div><span id="m">--</span><small>minutos</small></div>
+      <div><span id="s">--</span><small>segundos</small></div>
+    </div>
+  </div>
+  <div id="abierto"></div>
+</section>
+
+<canvas id="fuegos"></canvas>
+
+<script>
+(function(){
+const META = new Date("2027-01-01T00:00:00-03:00").getTime();
+const SECRETO = "PGZpZ3VyZSBjbGFzcz0icG9sYXJvaWQiPjxpbWcgc3JjPSJodHRwczovL2kucG9zdGltZy5jYy9oR3NWaGpDVC9JTUctMzgyMy5hdmlmIiBhbHQ9InZvcyB5IHlvLCAyMDI3Ij48ZmlnY2FwdGlvbj52b3MgeSB5bywgMjAyNzwvZmlnY2FwdGlvbj48L2ZpZ3VyZT48aDI+TWkgcHJpbWVyYSBjYXJ0YSBkZSAyMDI3PC9oMj48YXJ0aWNsZSBjbGFzcz0iY2FydGEiPjxwPk1pIGFtb3I6PC9wPjxwPjMxIGRlIGRpY2llbWJyZSBxdWVkw7MgYXRyw6FzLCB5IGhveSBlbXBpZXphIHVuIGHDsW8gbnVldm8uIFVuIGHDsW8gbGxlbm8gZGUgZMOtYXMgcXVlIHRvZGF2w61hIG5vIGNvbm9jZW1vcywgZGUgbW9tZW50b3MgcXVlIHRvZGF2w61hIG5vIHZpdmltb3MgeSBkZSByZWN1ZXJkb3MgcXVlIHRvZGF2w61hIHRlbmVtb3MgcXVlIGNvbnN0cnVpci4gWSBxdcOpIGxpbmRvIGVzIHNhYmVyIHF1ZSwgZW50cmUgdG9kYXMgbGFzIGNvc2FzIHF1ZSBwdWVkZW4gcGFzYXIsIHRlbmdvIGxhIGlsdXNpw7NuIGRlIGNvbXBhcnRpciBtdWNow61zaW1hcyBkZSBlbGxhcyBjb24gdm9zLjwvcD48cD5RdWVyw61hIHF1ZSBlc3RhIGZ1ZXJhIG1pIHByaW1lcmEgY2FydGEgZGVsIGHDsW8gcG9ycXVlIG5vIHF1ZXLDrWEgZGVqYXIgcGFzYXIgbGEgb3BvcnR1bmlkYWQgZGUgcmVjb3JkYXJ0ZSBhbGdvOiBubyBpbXBvcnRhIGN1w6FudG9zIGHDsW9zIGNhbWJpZW4sIGN1w6FudG9zIGNhbGVuZGFyaW9zIGFycmFucXVlbiBuaSBjdcOhbnRvcyBkw61hcyBwYXNlbiwgaGF5IGFsZ28gcXVlIHRlbmdvIG11eSBjbGFybyB5IGVzIHF1ZSB0ZSBzaWdvIGVsaWdpZW5kby48L3A+PHA+TWUgZW5jYW50YSBwZW5zYXIgZW4gdG9kbyBsbyBxdWUgbm9zIGVzcGVyYS4gRW4gbG9zIGx1Z2FyZXMgcXVlIHZhbW9zIGEgY29ub2NlciwgbGFzIHNhbGlkYXMgcXVlIHZhbW9zIGEgaGFjZXIsIGxhcyBjb3NhcyBudWV2YXMgcXVlIHZhbW9zIGEgZGVzY3VicmlyIHkgaGFzdGEgZW4gZXNvcyBkw61hcyBjb211bmVzIHF1ZSwgcG9yIHRlbmVydGUgYSB2b3MsIHRlcm1pbmFuIGNvbnZpcnRpw6luZG9zZSBlbiBkw61hcyBlc3BlY2lhbGVzLjwvcD48cD5RdWllcm8gcXVlIGVzdGUgYcOxbyBwb2RhbW9zIGN1bXBsaXIgbnVlc3Ryb3Mgb2JqZXRpdm9zLCBhY29tcGHDsWFybm9zIGVuIG51ZXN0cm9zIHByb3llY3RvcywgY2VsZWJyYXIgbnVlc3Ryb3MgbG9ncm9zIHkgZXN0YXIgcHJlc2VudGVzIGN1YW5kbyBsYXMgY29zYXMgbm8gc2FsZ2FuIGNvbW8gZXNwZXLDoWJhbW9zLiBRdWllcm8gc2VndWlyIGFwcmVuZGllbmRvIGEgcXVlcmVydGUgZGUgbGEgbWVqb3IgbWFuZXJhLCBjb25vY2VyIGNhZGEgdmV6IG3DoXMgZGUgdm9zIHkgZGVzY3VicmlyIG51ZXZhcyByYXpvbmVzIHBhcmEgZW5hbW9yYXJtZSBkZSBsYSBwZXJzb25hIHF1ZSBzb3MuPC9wPjxwPlRhbWJpw6luIHF1aWVybyBxdWUgc2VwYXMgcXVlIG5vIG5lY2VzaXRvIHF1ZSBlc3RlIGHDsW8gc2VhIHBlcmZlY3RvIHBhcmEgcXVlIHNlYSBoZXJtb3NvLiBTZWd1cmFtZW50ZSBoYWJyw6EgZGlmZXJlbmNpYXMsIGTDrWFzIGRpZsOtY2lsZXMgeSBtb21lbnRvcyBlbiBsb3MgcXVlIHRlbmdhbW9zIHF1ZSBhcHJlbmRlciBhIGVudGVuZGVybm9zIHVuIHBvcXVpdG8gbcOhcy4gUGVybyBlc3Blcm8gcXVlIG51bmNhIHBlcmRhbW9zIGxhcyBnYW5hcyBkZSBjdWlkYXJub3MsIGVzY3VjaGFybm9zIHkgcmVjb3JkYXIgcG9yIHF1w6kgZW1wZXphbW9zIGEgZWxlZ2lybm9zLjwvcD48cD5TaSBwdWRpZXJhIHBlZGlyIGFsZ28gcGFyYSBlc3RlIDIwMjcsIHBlZGlyw61hIHF1ZSB0ZW5nYW1vcyBtdWNow61zaW1vcyBtb21lbnRvcyBmZWxpY2VzIGp1bnRvcy4gUGVybyB0YW1iacOpbiBwZWRpcsOtYSBxdWUgc2VwYW1vcyBkaXNmcnV0YXIgZGUgbG9zIHBlcXVlw7FvczogdW5hIHRhcmRlIGN1YWxxdWllcmEsIHVuYSBjaGFybGEgc2luIG1vdGl2bywgdW5hIHNhbGlkYSBpbXByb3Zpc2FkYSBvIHNpbXBsZW1lbnRlIGVzdGFyIHVubyBhbCBsYWRvIGRlbCBvdHJvIHNpbiBuZWNlc2l0YXIgbmFkYSBtw6FzLjwvcD48cD5Tb2ZpLCBubyBzw6kgcXXDqSB0YW4gZGlzdGludG8gc2Vyw6EgZXN0ZSBhw7FvIGRlbCBhbnRlcmlvciwgcGVybyBzw60gc8OpIHF1ZSBxdWllcm8gcXVlIHRlbmdhIG11Y2hvIGRlIG5vc290cm9zLiBRdWllcm8gcXVlIGN1YW5kbyBsbGVndWUgZGljaWVtYnJlIHBvZGFtb3MgbWlyYXIgaGFjaWEgYXRyw6FzIHkgZGVjaXIgcXVlIGZ1ZSB1biBhw7FvIGxsZW5vIGRlIGhpc3RvcmlhcywgYXByZW5kaXphamVzIHkgYW1vci48L3A+PHA+R3JhY2lhcyBwb3IgaGFiZXIgc2lkbyBwYXJ0ZSBkZSBtaSAyMDI2LiBZIGdyYWNpYXMsIGRlc2RlIHlhLCBwb3IgdG9kbyBsbyBxdWUgdG9kYXbDrWEgbm9zIHF1ZWRhIHBvciB2aXZpciBlbiBlc3RlIDIwMjcuPC9wPjxwPk1pIGRlc2VvIHBhcmEgZXN0ZSBhw7FvIG5vIGVzIHNvbGFtZW50ZSB0ZW5lciB1biBhw7FvIGxpbmRvLCBzaW5vIGNvbnN0cnVpciB1bm8gcXVlIGFsZ8O6biBkw61hIHJlY29yZGVtb3MgY29uIHVuYSBzb25yaXNhLCBwb3JxdWUgbG8gdml2aW1vcyBqdW50b3MuPC9wPjxwPkZlbGl6IGHDsW8gbnVldm8sIG1pIGFtb3IuPC9wPjxwPlRlIGFtbyBtdWNow61zaW1vLiBRdWUgZXN0ZSBzZWEgZWwgcHJpbWVybyBkZSBtdWNob3MgYcOxb3MgbcOhcyBlbGlnacOpbmRvbm9zLjwvcD48cD5UdSBVbGlzZXMuIOKdpO+4jzwvcD48L2FydGljbGU+PGgyPjMgcGxhbmVzIGp1bnRvczwvaDI+PGRpdiBjbGFzcz0idGFyamV0YSI+PHNwYW4gY2xhc3M9Imljb25vIj7wn5iCPC9zcGFuPjxoMz5NdWNoYXMgcmlzYXM8L2gzPjwvZGl2PjxkaXYgY2xhc3M9InRhcmpldGEiPjxzcGFuIGNsYXNzPSJpY29ubyI+8J+Mtzwvc3Bhbj48aDM+VGVuZXIgc2FsaWRhcyBoZXJtb3NhczwvaDM+PC9kaXY+PGRpdiBjbGFzcz0idGFyamV0YSI+PHNwYW4gY2xhc3M9Imljb25vIj7wn42dPC9zcGFuPjxoMz5Db2NpbmFyIHJpY28ganVudG9zPC9oMz48L2Rpdj48aDI+VW5hIHNvcnByZXNhIHBhcmEgcmFzY2FyPC9oMj48ZGl2IGNsYXNzPSJyYXNjYSIgaWQ9InJhc2NhIj48ZGl2IGNsYXNzPSJwcmVtaW8iPlZhbGUgcG9yIGVsIGFicmF6byBxdWUgdGUgZGVibyDwn6SXPC9kaXY+PGNhbnZhcyBpZD0iY2FwYSI+PC9jYW52YXM+PC9kaXY+";
+const $ = id => document.getElementById(id);
+const libre = () => Date.now() >= META;
+let actual = "home", montado = false, festejado = false, abriendo = false;
+
+function ir(id){
+  actual = id;
+  document.querySelectorAll(".screen").forEach(s => s.classList.toggle("on", s.id === id));
+  document.body.classList.toggle("noche", id === "s2");
+  document.querySelectorAll(".abriendo").forEach(b => b.classList.remove("abriendo"));
+  abriendo = false;
+  window.scrollTo(0, 0);
+  revisar();
+}
+function abrir(btn, id){
+  if (abriendo) return;
+  abriendo = true;
+  btn.classList.add("abriendo");
+  setTimeout(() => { history.pushState({id:id}, ""); ir(id); }, 850);
+}
+$("b1").onclick = e => abrir(e.currentTarget, "s1");
+$("b2").onclick = e => abrir(e.currentTarget, "s2");
+document.querySelectorAll(".volver").forEach(b => b.onclick = () => history.back());
+window.addEventListener("popstate", e => ir(e.state ? e.state.id : "home"));
+history.replaceState(null, "");
+
+const frases = ["Tu sonrisa","La manera en la que conectamos","Cómo sos","Tu manera de ser","Todo de vos"];
+let n = 0, espera;
+$("bg").onclick = () => {
+  const f = $("frase");
+  f.classList.add("off");
+  clearTimeout(espera);
+  espera = setTimeout(() => { f.textContent = frases[n++ % frases.length]; f.classList.remove("off"); }, 300);
+};
+
+function revisar(){
+  const falta = META - Date.now();
+  if (falta > 0){
+    const t = Math.ceil(falta / 1000), dos = x => String(x).padStart(2, "0");
+    $("h").textContent = dos(Math.floor(t / 3600));
+    $("m").textContent = dos(Math.floor(t / 60) % 60);
+    $("s").textContent = dos(t % 60);
+    return;
+  }
+  $("t2").textContent = "El primero de 2027";
+  if (!montado){
+    montado = true;
+    const bytes = Uint8Array.from(atob(SECRETO), c => c.charCodeAt(0));
+    $("abierto").innerHTML = new TextDecoder().decode(bytes);
+    $("bloqueo").style.display = "none";
+    rascadita();
+  }
+  if (actual === "s2" && !festejado && !document.hidden){ festejado = true; fuegos(); }
+}
+function latido(){ revisar(); setTimeout(latido, 1000 - (Date.now() % 1000) + 5); }
+document.addEventListener("visibilitychange", revisar);
+
+function fuegos(){
+  const c = $("fuegos"), x = c.getContext("2d"), d = Math.min(devicePixelRatio || 1, 2);
+  const W = innerWidth, H = innerHeight;
+  c.width = W * d; c.height = H * d; x.scale(d, d);
+  const oros = ["#f7e3a6","#e6cb8a","#d4af37","#fff3cf"];
+  let chispas = [], papeles = [], ini = null, prox = 0;
+  for (let i = 0; i < 110; i++) papeles.push({x:Math.random()*W, y:-Math.random()*H, v:1.2+Math.random()*2.2, a:Math.random()*7, c:i%5 ? oros[i%4] : "#f6efe2"});
+  function cuadro(t){
+    if (ini === null) ini = t;
+    const pasado = t - ini;
+    x.clearRect(0, 0, W, H);
+    if (pasado > prox && pasado < 6000){
+      prox = pasado + 420;
+      const cx = W*(.15+Math.random()*.7), cy = H*(.1+Math.random()*.4), col = oros[Math.floor(Math.random()*4)];
+      for (let i = 0; i < 60; i++){
+        const a = Math.PI*2*i/60, v = 1.5 + Math.random()*3.5;
+        chispas.push({x:cx, y:cy, vx:Math.cos(a)*v, vy:Math.sin(a)*v, vida:1, c:col});
+      }
+    }
+    chispas = chispas.filter(p => p.vida > 0);
+    chispas.forEach(p => {
+      p.x += p.vx; p.y += p.vy; p.vx *= .97; p.vy = p.vy*.97 + .04; p.vida -= .014;
+      x.globalAlpha = Math.max(p.vida, 0); x.fillStyle = p.c;
+      x.beginPath(); x.arc(p.x, p.y, 2.2, 0, 7); x.fill();
+    });
+    x.globalAlpha = pasado < 7000 ? 1 : Math.max(0, 1 - (pasado-7000)/1500);
+    papeles.forEach(p => {
+      p.y += p.v; p.a += .07; p.x += Math.sin(p.a)*.8;
+      x.fillStyle = p.c; x.fillRect(p.x, p.y, 7, 4 + Math.abs(Math.sin(p.a))*5);
+    });
+    x.globalAlpha = 1;
+    if (pasado < 8500) requestAnimationFrame(cuadro); else x.clearRect(0, 0, W, H);
+  }
+  requestAnimationFrame(cuadro);
+}
+
+function rascadita(){
+  const caja = $("rasca"), c = $("capa"), x = c.getContext("2d", {willReadFrequently:true});
+  let w = 0, h = 0, activo = false, tocado = false, fin = false, ult = null, cont = 0;
+  function pintar(){
+    const nw = caja.clientWidth, nh = caja.clientHeight;
+    if (!nw || !nh || (nw === w && nh === h) || fin) return;
+    let previo = null;
+    if (tocado){ previo = document.createElement("canvas"); previo.width = c.width; previo.height = c.height; previo.getContext("2d").drawImage(c, 0, 0); }
+    w = nw; h = nh;
+    const d = Math.min(devicePixelRatio || 1, 2);
+    c.width = w*d; c.height = h*d;
+    x.setTransform(d, 0, 0, d, 0, 0);
+    x.globalCompositeOperation = "source-over";
+    if (previo){ x.drawImage(previo, 0, 0, w, h); return; }
+    const g = x.createLinearGradient(0, 0, w, h);
+    ["#9a9da3","#e4e6ea","#a9acb2","#d3d5da","#8f9298"].forEach((col, i) => g.addColorStop(i/4, col));
+    x.fillStyle = g; x.fillRect(0, 0, w, h);
+    x.fillStyle = "rgba(60,62,68,.7)"; x.font = "italic 24px Georgia, serif";
+    x.textAlign = "center"; x.textBaseline = "middle"; x.fillText("Rascá acá", w/2, h/2);
+  }
+  new ResizeObserver(pintar).observe(caja);
+  function punto(e){ const r = c.getBoundingClientRect(); return [(e.clientX-r.left)*w/r.width, (e.clientY-r.top)*h/r.height]; }
+  function raspar(p){
+    x.globalCompositeOperation = "destination-out";
+    x.lineWidth = 42; x.lineCap = x.lineJoin = "round";
+    x.beginPath(); x.moveTo(...(ult || p)); x.lineTo(p[0]+.1, p[1]); x.stroke();
+    ult = p; tocado = true;
+  }
+  function medir(){
+    const d = x.getImageData(0, 0, c.width, c.height).data;
+    let vacios = 0, total = 0;
+    for (let i = 3; i < d.length; i += 64){ total++; if (d[i] < 40) vacios++; }
+    if (vacios/total > .5){ fin = true; c.classList.add("fin"); }
+  }
+  c.addEventListener("pointerdown", e => { e.preventDefault(); activo = true; ult = null; c.setPointerCapture(e.pointerId); raspar(punto(e)); });
+  c.addEventListener("pointermove", e => { if (!activo || fin) return; e.preventDefault(); raspar(punto(e)); if (++cont % 8 === 0) medir(); });
+  ["pointerup","pointercancel"].forEach(n => c.addEventListener(n, () => { if (activo && !fin) medir(); activo = false; }));
+}
+
+latido();
+})();
+</script>
+</body>
+</html>
